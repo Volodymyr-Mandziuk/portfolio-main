@@ -35,6 +35,13 @@ const ProjectsSection = () => {
             github="https://github.com/Volodymyr-Mandziuk/color-selection"
             live="https://my-portfolio-841e6.web.app/colors"
           />
+
+          <ProjectCard
+            title="Resume Analyzer"
+            description="An AI-powered resume analyzer that evaluates PDF resumes, checks key information, and provides personalized feedback, strengths, weaknesses, and improvement suggestions."
+            github="https://github.com/Volodymyr-Mandziuk/resume-analyzer"
+            live="https://my-portfolio-841e6.web.app/resume-analyzer"
+          />
         </div>
       </div>
     </section>
